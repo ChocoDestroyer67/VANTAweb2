@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VANTA — Streetwear</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">VANTA</a>
+    <ul class="nav-links">
+      <li><a href="#calzados" class="nav-link">CALZADOS</a></li>
+      <li><a href="#pantalones" class="nav-link">PANTALONES</a></li>
+      <li><a href="#remeras" class="nav-link">REMERAS</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="cart-btn" id="cartBtn" aria-label="Carrito">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#calzados" class="mobile-link">CALZADOS</a></li>
+      <li><a href="#pantalones" class="mobile-link">PANTALONES</a></li>
+      <li><a href="#remeras" class="mobile-link">REMERAS</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-noise"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">NUEVA COLECCIÓN — 2026</p>
+      <h1 class="hero-title">
+        <span class="title-line" data-text="VANTA">VANTA</span>
+      </h1>
+      <p class="hero-sub">El negro más oscuro. El estilo más puro.</p>
+      <a href="#calzados" class="hero-cta">
+        <span>EXPLORAR</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="5" y1="12" x2="19" y2="12"/>
+          <polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>VANTA</span><span>—</span>
+      <span>STREETWEAR</span><span>—</span>
+      <span>NUEVA COLECCIÓN</span><span>—</span>
+      <span>VANTA</span><span>—</span>
+      <span>STREETWEAR</span><span>—</span>
+      <span>NUEVA COLECCIÓN</span><span>—</span>
+      <span>VANTA</span><span>—</span>
+      <span>STREETWEAR</span><span>—</span>
+      <span>NUEVA COLECCIÓN</span><span>—</span>
+    </div>
+  </div>
+
+  <!-- Sección CALZADOS -->
+  <section class="category-section" id="calzados">
+    <div class="section-header">
+      <div class="section-label">01</div>
+      <h2 class="section-title">CALZADOS</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="products-grid">
+
+      <article class="product-card" data-id="CAL001" data-name="VANTA RUNNER X1" data-price="89990">
+        <div class="product-img-wrap">
+          <img src="images/products/calzados/runner-x1-a.jpg" alt="VANTA RUNNER X1" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/calzados/runner-x1-b.jpg" alt="VANTA RUNNER X1 lateral" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="CAL001" data-name="VANTA RUNNER X1" data-price="89990">+ AGREGAR</button>
+          </div>
+          <span class="product-badge">NEW</span>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">VANTA RUNNER X1</h3>
+            <span class="product-code">CAL-001</span>
+          </div>
+          <p class="product-price">$89.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="CAL002" data-name="SHADOW HI-TOP" data-price="104990">
+        <div class="product-img-wrap">
+          <img src="images/products/calzados/shadow-hi-a.jpg" alt="SHADOW HI-TOP" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/calzados/shadow-hi-b.jpg" alt="SHADOW HI-TOP lateral" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="CAL002" data-name="SHADOW HI-TOP" data-price="104990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">SHADOW HI-TOP</h3>
+            <span class="product-code">CAL-002</span>
+          </div>
+          <p class="product-price">$104.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="CAL003" data-name="VOID SLIP-ON" data-price="69990">
+        <div class="product-img-wrap">
+          <img src="images/products/calzados/void-slip-a.jpg" alt="VOID SLIP-ON" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/calzados/void-slip-b.jpg" alt="VOID SLIP-ON superior" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="CAL003" data-name="VOID SLIP-ON" data-price="69990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">VOID SLIP-ON</h3>
+            <span class="product-code">CAL-003</span>
+          </div>
+          <p class="product-price">$69.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="CAL004" data-name="MATTE BOOT V2" data-price="119990">
+        <div class="product-img-wrap">
+          <img src="images/products/calzados/matte-boot-a.jpg" alt="MATTE BOOT V2" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/calzados/matte-boot-b.jpg" alt="MATTE BOOT V2 suela" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="CAL004" data-name="MATTE BOOT V2" data-price="119990">+ AGREGAR</button>
+          </div>
+          <span class="product-badge sold-out">AGOTADO</span>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">MATTE BOOT V2</h3>
+            <span class="product-code">CAL-004</span>
+          </div>
+          <p class="product-price">$119.990</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="full-divider"></div>
+
+  <!-- Sección PANTALONES -->
+  <section class="category-section" id="pantalones">
+    <div class="section-header">
+      <div class="section-label">02</div>
+      <h2 class="section-title">PANTALONES</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="products-grid">
+
+      <article class="product-card" data-id="PAN001" data-name="CARGO VANTA" data-price="74990">
+        <div class="product-img-wrap">
+          <img src="images/products/pantalones/cargo-vanta-a.jpg" alt="CARGO VANTA" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/pantalones/cargo-vanta-b.jpg" alt="CARGO VANTA detalle" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="PAN001" data-name="CARGO VANTA" data-price="74990">+ AGREGAR</button>
+          </div>
+          <span class="product-badge">NEW</span>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">CARGO VANTA</h3>
+            <span class="product-code">PAN-001</span>
+          </div>
+          <p class="product-price">$74.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="PAN002" data-name="WIDE LEG SHADOW" data-price="84990">
+        <div class="product-img-wrap">
+          <img src="images/products/pantalones/wide-leg-a.jpg" alt="WIDE LEG SHADOW" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/pantalones/wide-leg-b.jpg" alt="WIDE LEG SHADOW posterior" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="PAN002" data-name="WIDE LEG SHADOW" data-price="84990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">WIDE LEG SHADOW</h3>
+            <span class="product-code">PAN-002</span>
+          </div>
+          <p class="product-price">$84.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="PAN003" data-name="TECH JOGGER V3" data-price="59990">
+        <div class="product-img-wrap">
+          <img src="images/products/pantalones/tech-jogger-a.jpg" alt="TECH JOGGER V3" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/pantalones/tech-jogger-b.jpg" alt="TECH JOGGER V3 cintura" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="PAN003" data-name="TECH JOGGER V3" data-price="59990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">TECH JOGGER V3</h3>
+            <span class="product-code">PAN-003</span>
+          </div>
+          <p class="product-price">$59.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="PAN004" data-name="DENIM VOID" data-price="94990">
+        <div class="product-img-wrap">
+          <img src="images/products/pantalones/denim-void-a.jpg" alt="DENIM VOID" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/pantalones/denim-void-b.jpg" alt="DENIM VOID detalle" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="PAN004" data-name="DENIM VOID" data-price="94990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">DENIM VOID</h3>
+            <span class="product-code">PAN-004</span>
+          </div>
+          <p class="product-price">$94.990</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="full-divider"></div>
+
+  <!-- Sección REMERAS -->
+  <section class="category-section" id="remeras">
+    <div class="section-header">
+      <div class="section-label">03</div>
+      <h2 class="section-title">REMERAS</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="products-grid">
+
+      <article class="product-card" data-id="REM001" data-name="VANTA CORE TEE" data-price="34990">
+        <div class="product-img-wrap">
+          <img src="images/products/remeras/core-tee-a.jpg" alt="VANTA CORE TEE" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/remeras/core-tee-b.jpg" alt="VANTA CORE TEE posterior" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="REM001" data-name="VANTA CORE TEE" data-price="34990">+ AGREGAR</button>
+          </div>
+          <span class="product-badge">BEST</span>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">VANTA CORE TEE</h3>
+            <span class="product-code">REM-001</span>
+          </div>
+          <p class="product-price">$34.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="REM002" data-name="OVERSIZED VOID" data-price="42990">
+        <div class="product-img-wrap">
+          <img src="images/products/remeras/oversized-void-a.jpg" alt="OVERSIZED VOID" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/remeras/oversized-void-b.jpg" alt="OVERSIZED VOID detalle" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="REM002" data-name="OVERSIZED VOID" data-price="42990">+ AGREGAR</button>
+          </div>
+          <span class="product-badge">NEW</span>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">OVERSIZED VOID</h3>
+            <span class="product-code">REM-002</span>
+          </div>
+          <p class="product-price">$42.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="REM003" data-name="LONG SHADOW LS" data-price="49990">
+        <div class="product-img-wrap">
+          <img src="images/products/remeras/long-shadow-a.jpg" alt="LONG SHADOW LS" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/remeras/long-shadow-b.jpg" alt="LONG SHADOW LS manga" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="REM003" data-name="LONG SHADOW LS" data-price="49990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">LONG SHADOW LS</h3>
+            <span class="product-code">REM-003</span>
+          </div>
+          <p class="product-price">$49.990</p>
+        </div>
+      </article>
+
+      <article class="product-card" data-id="REM004" data-name="GRAPHIC VANTA X" data-price="39990">
+        <div class="product-img-wrap">
+          <img src="images/products/remeras/graphic-x-a.jpg" alt="GRAPHIC VANTA X" class="img-main" loading="lazy" onerror="this.src='images/placeholder.jpg'"/>
+          <img src="images/products/remeras/graphic-x-b.jpg" alt="GRAPHIC VANTA X gráfico" class="img-hover" loading="lazy" onerror="this.src='images/placeholder-2.jpg'"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="REM004" data-name="GRAPHIC VANTA X" data-price="39990">+ AGREGAR</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-meta">
+            <h3 class="product-name">GRAPHIC VANTA X</h3>
+            <span class="product-code">REM-004</span>
+          </div>
+          <p class="product-price">$39.990</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Carrito lateral -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>CARRITO</h2>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <p>Tu carrito está vacío.</p>
+        <span>Agregá productos para comenzar.</span>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>TOTAL</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="checkout-btn">FINALIZAR COMPRA</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">VANTA</p>
+        <p class="footer-tagline">El negro más oscuro.<br/>El estilo más puro.</p>
+      </div>
+      <nav class="footer-nav">
+        <div class="footer-col">
+          <p class="footer-col-title">COLECCIÓN</p>
+          <a href="#calzados">Calzados</a>
+          <a href="#pantalones">Pantalones</a>
+          <a href="#remeras">Remeras</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">INFO</p>
+          <a href="#">Sobre VANTA</a>
+          <a href="#">Envíos</a>
+          <a href="#">Cambios</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">CONTACTO</p>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="mailto:hola@vanta.ar">hola@vanta.ar</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VANTA. Todos los derechos reservados.</p>
+      <p>Buenos Aires, Argentina.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
